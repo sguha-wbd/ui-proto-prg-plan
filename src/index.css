@@ -1,0 +1,20 @@
+@import '@bryntum/schedulerpro/fontawesome/css/fontawesome.css';
+@import '@bryntum/schedulerpro/fontawesome/css/solid.css';
+@import '@bryntum/schedulerpro/schedulerpro.css';
+@import '@bryntum/schedulerpro/stockholm-light.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fff;
+  color: #333;
+}

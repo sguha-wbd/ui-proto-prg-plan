@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "resources": {
+    "rows": [
+      { "id": "mon-0800", "name": "8:00",  "dayGroup": "Monday",  "timeLabel": "8:00"  },
+      { "id": "mon-0830", "name": "8:30",  "dayGroup": "Monday",  "timeLabel": "8:30"  },
+      { "id": "mon-0900", "name": "9:00",  "dayGroup": "Monday",  "timeLabel": "9:00"  },
+      { "id": "mon-0930", "name": "9:30",  "dayGroup": "Monday",  "timeLabel": "9:30"  },
+      { "id": "mon-1000", "name": "10:00", "dayGroup": "Monday",  "timeLabel": "10:00" },
+      { "id": "mon-1030", "name": "10:30", "dayGroup": "Monday",  "timeLabel": "10:30" },
+      { "id": "mon-1100", "name": "11:00", "dayGroup": "Monday",  "timeLabel": "11:00" },
+      { "id": "mon-1130", "name": "11:30", "dayGroup": "Monday",  "timeLabel": "11:30" },
+      { "id": "tue-0800", "name": "8:00",  "dayGroup": "Tuesday", "timeLabel": "8:00"  },
+      { "id": "tue-0830", "name": "8:30",  "dayGroup": "Tuesday", "timeLabel": "8:30"  },
+      { "id": "tue-0900", "name": "9:00",  "dayGroup": "Tuesday", "timeLabel": "9:00"  },
+      { "id": "tue-0930", "name": "9:30",  "dayGroup": "Tuesday", "timeLabel": "9:30"  },
+      { "id": "tue-1000", "name": "10:00", "dayGroup": "Tuesday", "timeLabel": "10:00" },
+      { "id": "tue-1030", "name": "10:30", "dayGroup": "Tuesday", "timeLabel": "10:30" },
+      { "id": "tue-1100", "name": "11:00", "dayGroup": "Tuesday", "timeLabel": "11:00" },
+      { "id": "tue-1130", "name": "11:30", "dayGroup": "Tuesday", "timeLabel": "11:30" }
+    ]
+  },
+  "events": {
+    "rows": [
+      {
+        "id": "baking-champ",
+        "name": "Baking Champ.",
+        "startDate": "2027-01-19T10:00:00",
+        "endDate": "2027-03-23T10:30:00",
+        "eventColor": "#fde074",
+        "barStyle": "baking-champ",
+        "showType": "series",
+        "note": "Cat in the Hat WBD Integration. Film releases 4Q26",
+        "episodes": [202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216]
+      },
+      {
+        "id": "breakfast-wars-1",
+        "name": "Breakfast Wars",
+        "startDate": "2027-03-17T08:00:00",
+        "endDate": "2027-06-08T08:30:00",
+        "eventColor": "#aeeeee",
+        "barStyle": "breakfast-wars",
+        "showType": "series",
+        "note": "",
+        "episodes": [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111]
+      },
+      {
+        "id": "breakfast-wars-2",
+        "name": "BW",
+        "startDate": "2027-07-26T08:00:00",
+        "endDate": "2027-08-09T08:30:00",
+        "eventColor": "#aeeeee",
+        "barStyle": "breakfast-wars",
+        "showType": "series",
+        "note": "",
+        "episodes": [112, 113]
+      },
+      {
+        "id": "placeholder-purple",
+        "name": "",
+        "startDate": "2027-03-30T11:00:00",
+        "endDate": "2027-04-06T11:30:00",
+        "barStyle": "placeholder-purple",
+        "showType": "placeholder",
+        "episodes": []
+      },
+      {
+        "id": "placeholder-lk",
+        "name": "LK",
+        "startDate": "2027-05-24T09:00:00",
+        "endDate": "2027-05-31T09:30:00",
+        "barStyle": "placeholder-lk",
+        "showType": "placeholder",
+        "episodes": []
+      }
+    ]
+  },
+  "assignments": {
+    "rows": [
+      { "id": "a1", "event": "baking-champ",       "resource": "mon-1000" },
+      { "id": "a2", "event": "breakfast-wars-1",   "resource": "tue-0800" },
+      { "id": "a3", "event": "breakfast-wars-2",   "resource": "tue-0800" },
+      { "id": "a4", "event": "placeholder-purple", "resource": "tue-1100" },
+      { "id": "a5", "event": "placeholder-lk",     "resource": "tue-0900" }
+    ]
+  },
+  "timeRanges": {
+    "rows": [
+      {
+        "id": "americas-250th",
+        "name": "America's 250th Week",
+        "startDate": "2027-01-26T08:00:00",
+        "endDate": "2027-03-16T12:00:00",
+        "cls": "americas-week-range"
+      },
+      {
+        "id": "highlight-0119",
+        "startDate": "2027-01-19T00:00:00",
+        "endDate": "2027-01-20T00:00:00",
+        "cls": "highlight-week"
+      },
+      {
+        "id": "highlight-0614",
+        "startDate": "2027-06-14T00:00:00",
+        "endDate": "2027-06-15T00:00:00",
+        "cls": "highlight-week"
+      },
+      {
+        "id": "highlight-0420",
+        "startDate": "2027-04-20T00:00:00",
+        "endDate": "2027-04-21T00:00:00",
+        "cls": "highlight-week"
+      },
+      {
+        "id": "highlight-0816",
+        "startDate": "2027-08-16T00:00:00",
+        "endDate": "2027-08-17T00:00:00",
+        "cls": "highlight-week"
+      },
+      {
+        "id": "marker-mar2",
+        "startDate": "2027-03-02T08:00:00",
+        "endDate": "2027-03-03T12:00:00",
+        "cls": "vertical-marker-yellow"
+      },
+      {
+        "id": "marker-mar7",
+        "startDate": "2027-03-07T08:00:00",
+        "endDate": "2027-03-08T12:00:00",
+        "cls": "vertical-marker-orange"
+      },
+      {
+        "id": "marker-apr1",
+        "startDate": "2027-04-01T08:00:00",
+        "endDate": "2027-04-02T12:00:00",
+        "cls": "vertical-marker-yellow"
+      }
+    ]
+  }
+}

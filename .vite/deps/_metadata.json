@@ -1,0 +1,46 @@
+{
+  "hash": "387d2a02",
+  "configHash": "8917f208",
+  "lockfileHash": "d1ce7ba3",
+  "browserHash": "aa07e889",
+  "optimized": {
+    "@bryntum/schedulerpro": {
+      "src": "../../node_modules/@bryntum/schedulerpro/schedulerpro.module.js",
+      "file": "@bryntum_schedulerpro.js",
+      "fileHash": "5b117add",
+      "needsInterop": false
+    },
+    "@bryntum/schedulerpro-react": {
+      "src": "../../node_modules/@bryntum/schedulerpro-react/lib/index.js",
+      "file": "@bryntum_schedulerpro-react.js",
+      "fileHash": "3548faf4",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "da0ad931",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "dd888438",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-6JYEASBE": {
+      "file": "chunk-6JYEASBE.js"
+    },
+    "chunk-OILPCKLV": {
+      "file": "chunk-OILPCKLV.js"
+    },
+    "chunk-RH5HBEDP": {
+      "file": "chunk-RH5HBEDP.js"
+    },
+    "chunk-5WRI5ZAA": {
+      "file": "chunk-5WRI5ZAA.js"
+    }
+  }
+}

@@ -1,0 +1,455 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+  background: #fff;
+}
+
+/* ── Header ─────────────────────────────────────────── */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.45rem 0.75rem;
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  flex-shrink: 0;
+}
+
+.header-left,
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.header-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.day-part-select {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  color: #333;
+  border: 1px solid #d0d0d0;
+  border-radius: 4px;
+  padding: 0.3rem 0.6rem;
+  background: #fff;
+}
+
+.day-part-value { font-weight: 500; }
+.chevron { font-size: 0.65rem; color: #666; }
+
+.icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #444;
+}
+
+.icon-btn.round { border-radius: 50%; }
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  cursor: pointer;
+  position: relative;
+  color: #333;
+}
+
+.toggle input { position: absolute; opacity: 0; width: 0; height: 0; }
+
+.toggle-track {
+  width: 32px;
+  height: 18px;
+  background: #ccc;
+  border-radius: 9px;
+  position: relative;
+  transition: background 0.2s;
+}
+
+.toggle-track::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  background: #fff;
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+
+.toggle input:checked + .toggle-track { background: #7b4fc8; }
+.toggle input:checked + .toggle-track::after { transform: translateX(14px); }
+
+.avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #4a7fd4;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.65rem;
+  font-weight: 600;
+}
+
+.avatar-photo {
+  background: linear-gradient(135deg, #e8a0a0, #c47d7d);
+}
+
+/* ── Scheduler container ────────────────────────────── */
+.scheduler-container {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  background: #fff;
+  border-bottom: 2px solid #ffc0cb;
+}
+
+.scheduler-container .b-schedulerpro {
+  height: 100%;
+  border: none;
+  font-size: 12px;
+  background: #fff !important;
+}
+
+/* ── Footer ─────────────────────────────────────────── */
+.app-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.4rem 0.75rem;
+  background: #fff;
+  border-top: 1px solid #e0e0e0;
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  color: #333;
+}
+
+.footer-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.tag { font-size: 0.75rem; }
+.tag em { font-style: normal; font-weight: 700; }
+.count-blue { color: #007bff; }
+.count-green { color: #28a745; }
+.count-orange { color: #ff8c00; }
+
+.footer-right { display: flex; align-items: center; gap: 0.5rem; }
+
+.scroll-track {
+  width: 120px;
+  height: 6px;
+  background: #e8d0f0;
+  border-radius: 3px;
+  position: relative;
+}
+
+.scroll-thumb {
+  position: absolute;
+  left: 30%;
+  width: 30%;
+  height: 100%;
+  background: #c8a0d8;
+  border-radius: 3px;
+}
+
+.nav-pill {
+  display: flex;
+  background: #1a1a1a;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.nav-btn {
+  width: 28px;
+  height: 26px;
+  border: none;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.restart-btn {
+  padding: 0.25rem 0.6rem;
+  border: 1px solid #d0d0d0;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 0.7rem;
+  cursor: pointer;
+  color: #333;
+}
+
+/* ── Bryntum light grid overrides ───────────────────── */
+.b-schedulerpro {
+  --scheduler-border-color: #e0e0e0;
+  --scheduler-background-color: #fff;
+}
+
+.b-schedulerpro .b-grid-header,
+.b-schedulerpro .b-sch-header-timeaxis-cell {
+  background: #eeeeee !important;
+  color: #333 !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  border-color: #d0d0d0 !important;
+}
+
+.b-schedulerpro .b-grid-row {
+  background: #fff !important;
+  border-color: #e0e0e0 !important;
+}
+
+.b-schedulerpro .b-sch-timeaxis-cell {
+  background: #fff !important;
+  border-color: #e0e0e0 !important;
+  width: 36px !important;
+  min-width: 36px !important;
+  max-width: 36px !important;
+}
+
+.b-schedulerpro .b-grid-row {
+  min-height: 36px !important;
+  height: 36px !important;
+}
+
+.b-schedulerpro .b-group-row {
+  background: #f5f5f5 !important;
+  font-weight: 700 !important;
+  font-size: 13px !important;
+  color: #333 !important;
+}
+
+.b-schedulerpro .b-grid-cell {
+  font-size: 12px !important;
+  color: #444 !important;
+  border-color: #e0e0e0 !important;
+  background: #fff !important;
+}
+
+.b-schedulerpro .b-grid-body-container,
+.b-schedulerpro .b-sch-foreground-canvas,
+.b-schedulerpro .b-timeline-subgrid {
+  background: #fff !important;
+}
+
+.b-schedulerpro .b-sch-event-wrap {
+  border-radius: 2px !important;
+}
+
+/* Baking Champ. — pale yellow */
+.b-schedulerpro .evt-baking-champ.b-sch-event {
+  background: #fde074 !important;
+  border: 1px solid #e8c84a !important;
+  color: #333 !important;
+}
+
+/* Breakfast Wars — light cyan */
+.b-schedulerpro .evt-breakfast-wars.b-sch-event {
+  background: #aeeeee !important;
+  border: 1px solid #7ec8c8 !important;
+  color: #333 !important;
+}
+
+/* Purple placeholder */
+.b-schedulerpro .evt-placeholder-purple.b-sch-event {
+  background: transparent !important;
+  border: 2px solid #800080 !important;
+  box-shadow: none !important;
+}
+
+/* Orange LK placeholder */
+.b-schedulerpro .evt-placeholder-lk.b-sch-event {
+  background: transparent !important;
+  border: 2px dashed #ffa500 !important;
+  box-shadow: none !important;
+}
+
+.lk-badge {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  width: 18px;
+  height: 18px;
+  background: #ffa500;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 7px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ffffcc;
+}
+
+/* America's 250th Week — peach header band */
+.americas-week-range {
+  background: #ffe8b9 !important;
+}
+
+.b-sch-timerange.americas-week-range label,
+.b-sch-timerange.americas-week-range .b-sch-timerange-label {
+  font-weight: 700 !important;
+  font-size: 10px !important;
+  color: #333 !important;
+  background: transparent !important;
+}
+
+/* Highlighted week columns (header only) */
+.b-sch-header-timeaxis-cell.highlight-week {
+  background: #333 !important;
+  color: #fff !important;
+}
+
+.b-sch-timeaxis-cell.highlight-week {
+  background: #fff !important;
+}
+
+/* Vertical markers */
+.vertical-marker-yellow,
+.b-sch-timerange.vertical-marker-yellow {
+  background: transparent !important;
+  border-left: 2px solid #ffff00 !important;
+}
+
+.vertical-marker-orange,
+.b-sch-timerange.vertical-marker-orange {
+  background: transparent !important;
+  border-left: 2px solid #ffa500 !important;
+}
+
+/* ── Event content ──────────────────────────────────── */
+.event-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 1px 3px;
+  overflow: hidden;
+  height: 100%;
+  pointer-events: none;
+}
+
+.event-title {
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #333;
+  line-height: 1.2;
+}
+
+.episode-row {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 3px;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.episode-segment {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: 24px;
+}
+
+.episode-triangle {
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-bottom: 8px solid #ffa500;
+}
+
+.episode-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border-radius: 2px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.episode-chip.baking {
+  background: #fde074;
+  border: 1px solid #e8c84a;
+}
+
+.episode-chip.teal {
+  background: #aeeeee;
+  border: 1px solid #7ec8c8;
+}
+
+.episode-num {
+  font-size: 10px;
+  font-weight: 700;
+  color: #555;
+  line-height: 1;
+}
+
+.b-schedulerpro .b-sch-line {
+  border-color: #e0e0e0 !important;
+}
+
+/* ── Tooltip (dark blue per screenshot) ─────────────── */
+.b-eventtip,
+.b-sch-event-tooltip,
+.b-tooltip {
+  background: #2b0080 !important;
+  border: none !important;
+  border-radius: 4px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25) !important;
+  color: #fff !important;
+  padding: 0 !important;
+}
+
+.b-eventtip .b-tooltip-content,
+.b-sch-event-tooltip .b-tooltip-content {
+  background: #2b0080 !important;
+  color: #fff !important;
+  padding: 8px 12px !important;
+}
+
+.broadcast-tooltip-title {
+  font-weight: 700;
+  font-size: 12px;
+  margin-bottom: 4px;
+  color: #fff;
+}
+
+.broadcast-tooltip-body {
+  font-size: 11px;
+  line-height: 1.4;
+  color: #fff;
+}
+
+.broadcast-tooltip-label {
+  font-weight: 600;
+}
+
+.b-schedulerpro .b-horizontaltimeaxis-row:last-child .b-sch-header-timeaxis-cell {
+  font-weight: 500;
+}

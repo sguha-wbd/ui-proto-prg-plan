@@ -1,0 +1,10 @@
+{
+  "hoursCount": 42.5,
+  "statusCounts": {
+    "borrow": 1,
+    "return": 3,
+    "new": 2,
+    "special": 1,
+    "tbd": 1
+  }
+}
